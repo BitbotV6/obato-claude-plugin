@@ -2,7 +2,7 @@
   "mcpServers": {
     "obato": {
       "type": "http",
-      "url": "https://lxwmpzawnvyyljpqjqmx.supabase.co/functions/v1/obato-mcp"
+      "url": "https://obato.eu/mcp"
     }
   }
 }

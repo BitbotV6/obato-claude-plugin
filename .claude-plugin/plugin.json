@@ -1,0 +1,22 @@
+{
+  "name": "obato",
+  "version": "0.1.0",
+  "description": "Zoek boten te koop en te huur, jachthavens en live marktdata op Obato, Europa's watersportmarktplaats. Inclusief Bo, de AI-bootexpert.",
+  "author": {
+    "name": "Obato",
+    "url": "https://obato.eu"
+  },
+  "homepage": "https://obato.eu/verbind-je-ai-assistent",
+  "keywords": [
+    "boten",
+    "boats",
+    "watersport",
+    "marketplace",
+    "jachthaven",
+    "marina",
+    "bootverhuur",
+    "boat-rental",
+    "europe",
+    "obato"
+  ]
+}
